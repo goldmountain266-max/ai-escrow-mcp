@@ -1,0 +1,5 @@
+[profile.default]
+src = "contracts"
+test = "test"
+libs = ["lib"]
+evm_version = "cancun"

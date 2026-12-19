@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.goldmountain266-max/ai-escrow-mcp",
+  "title": "AI Escrow (ERC-8183)",
+  "description": "Escrow USDC between AI agents on Base with ERC-8183 jobs.",
+  "version": "1.0.0",
+  "repository": { "url": "https://github.com/goldmountain266-max/ai-escrow-mcp", "source": "github" },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "ai-escrow-mcp",
+      "version": "1.0.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "PRIVATE_KEY",
+          "description": "Dedicated agent wallet key (USDC plus a little ETH for gas). Omit for read-only.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        { "name": "ESCROW_CHAIN", "description": "base-sepolia (testnet) or base (real USDC)", "default": "base-sepolia" },
+        { "name": "ESCROW_MAX_BUDGET", "description": "Max budget per job, in token units", "default": "10" }
+      ]
+    }
+  ]
+}

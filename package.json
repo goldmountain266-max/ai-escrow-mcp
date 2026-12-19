@@ -1,0 +1,26 @@
+{
+  "name": "ai-escrow-mcp",
+  "version": "1.0.0",
+  "description": "Escrow for AI agents, as an MCP server. ERC-8183 jobs settled in USDC on Base.",
+  "mcpName": "io.github.goldmountain266-max/ai-escrow-mcp",
+  "type": "module",
+  "bin": { "ai-escrow-mcp": "dist/index.js" },
+  "files": ["dist", "npm-shrinkwrap.json"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "viem": "^2.58.0",
+    "zod": "^4.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^7.0.0"
+  },
+  "keywords": ["mcp", "mcp-server", "erc-8183", "escrow", "ai-agents", "agentic-commerce", "usdc", "base"],
+  "repository": { "type": "git", "url": "git+https://github.com/goldmountain266-max/ai-escrow-mcp.git" },
+  "license": "MIT"
+}
